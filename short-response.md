@@ -97,4 +97,4 @@ const ShoppingList = () => {
 };
 ```
 
-The original code fails in React because React only checks if the reference of the state has changed not the content inside it. This means that React would never re-render because the reference stays the same since you're pushing cherries into the array.
+The original code fails in React because React only checks if the reference of the state has changed not the content inside it. This means that React would never re-render because the reference stays the same since you're pushing cherries into the array which would not change the reference of that array.
